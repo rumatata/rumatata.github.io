@@ -1,0 +1,53 @@
+/* ===== Парение ===== */
+@keyframes float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -10px;
+  }
+}
+[data-float] {
+  animation: float 4s ease-in-out infinite;
+  transition: scale 0.4s ease;
+  cursor: zoom-in;
+}
+[data-float="2"] {
+  animation-duration: 5s;
+  animation-delay: -1.5s;
+}
+[data-float="3"] {
+  animation-duration: 4.5s;
+  animation-delay: -3s;
+}
+
+/* ===== Увеличение при наведении ===== */
+[data-float]:hover {
+  scale: 1.06;
+  z-index: 10;
+}
+
+/* ===== Надпись у курсора ===== */
+[data-cursor-label] {
+  position: fixed;
+  left: 0;
+  top: 0;
+  transform: translate(18px, 18px);
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  background: #000;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-float] {
+    animation: none;
+  }
+}

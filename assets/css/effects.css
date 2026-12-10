@@ -1,0 +1,171 @@
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_heading._1) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_heading._1) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_heading._2) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_heading._2) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_heading._3) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_heading._3) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_imgs-wrap) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_imgs-wrap) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_img-wrap) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_img-wrap) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is([animation="scale"]) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is([animation="scale"]) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.button_gradient-ball.ball-1) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.button_gradient-ball.ball-1) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.navbar_hamburger-line._1) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.navbar_hamburger-line._1) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.navbar_hamburger-line._2) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.navbar_hamburger-line._2) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_headings) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_headings) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_text) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_text) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_button) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_button) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.footer_brand) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.footer_brand) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_img) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-header_img) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.button_gradient-ball.ball-2) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.button_gradient-ball.ball-2) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-about_component) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-about_component) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-about_img) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-about_img) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-about_img-text) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.home-about_img-text) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.scroll-note_text) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.scroll-note_text) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.brands_list) {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3):is(.brands_list) * {
+  visibility: hidden !important;
+}
+html.w-mod-js:not(.w-mod-ix3)
+  :is(
+    .section_about-header .text-style-label,
+    .section_about-header h1,
+    .about-header_cube,
+    :is(.faq_accordion, .faq_accordion) .faq_answer-wrap,
+    :is(.faq_accordion, .faq_accordion) .faq_button-line.is-second,
+    .home-header_heading._1,
+    .home-header_heading._2,
+    .home-header_heading._3,
+    .home-header_imgs-wrap,
+    .home-header_img-wrap,
+    :is(.newsletter_button, .newsletter_button) .newsletter_btn-wrap,
+    .section_services .heading-style-h3,
+    [animation="scale"],
+    .section_values .about-values_img-wrap._2,
+    .section_values .about-values_img-wrap._3,
+    .section_values .about-values_block-content._1,
+    .section_values .about-values_block-content._2,
+    .section_values .about-values_block-content._3,
+    .button_gradient-ball.ball-1,
+    .navbar_hamburger-line._1,
+    .navbar_hamburger-line._2,
+    .home-header_headings,
+    .home-header_text,
+    .home-header_button,
+    .footer_brand,
+    .home-header_img,
+    .navbar_link .navbar_link-text._1,
+    .navbar_link .navbar_link-text._2,
+    .button_gradient-ball.ball-2,
+    .home-about_component,
+    .home-about_img,
+    .home-about_img-text,
+    .scroll-note_text,
+    :is(.blog-list_block, .blog-list_block) .blog-list_img,
+    .brands_list,
+    :is(.button, .button) .button_gradient,
+    :is(.button, .button) .button_gradient-glow
+  ) {
+  visibility: hidden !important;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  background-color: #1d3349;
+}
